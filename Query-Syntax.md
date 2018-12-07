@@ -1,6 +1,5 @@
 Query Options Via JS
-`
-{
+`{
   where : {
     column : {">":"value"}, //greater than
     column : {">=":"value"}, //greater than or equal to
@@ -18,5 +17,4 @@ Query Options Via JS
      ]
       
   }
-}
-`
+}`
